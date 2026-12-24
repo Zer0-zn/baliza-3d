@@ -12,8 +12,11 @@ endorsed by Bohemia Interactive.
 ### Requirements- 64-bit Windows 10 or later.- A graphics card with WebGL 2 support. On a modest PC, set **Layers > Tree
 density** to low.
 Use the public 2D maps for the best experience and level of detail. I do not own the 2D maps; the links are public, and anyone can find them online. Credit for the maps goes to the authors.
+
 Chernarus 2D MAP https://i.imgur.com/pdGDN2T.jpeg
+
 Livonia 2D MAP https://drive.usercontent.google.com/download?id=1OHniUrD_A5S1mV-NGysS2OnTiHq6eTTM&export=download&authuser=0&confirm=t&uuid=1343e227-b65f-4a13-a2e0-c265064f7ec9&at=AHZVoIN2Gd1qrpLL9GTsnL5Ka2A9%3A1798024705100 
+
 ## The map- Chernarus (15.36 x 15.36 km) and Livonia (12.8 x 12.8 km), with relief, roads,
 tracks, railways, airfields, ports, forests, fields and power lines.- More than 17,000 buildings, wrecks and structures at their official positions,
 with sizes measured on maps. The ten castles and the prison have their own models.- 3D and 2D views, each with satellite-style, relief and topographic looks, plus
