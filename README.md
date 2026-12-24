@@ -11,6 +11,9 @@ endorsed by Bohemia Interactive.
 3. Open `Baliza3D.exe as admin`.
 ### Requirements- 64-bit Windows 10 or later.- A graphics card with WebGL 2 support. On a modest PC, set **Layers > Tree
 density** to low.
+Use the public 2D maps for the best experience and level of detail. I do not own the 2D maps; the links are public, and anyone can find them online. Credit for the maps goes to the authors.
+Chernarus 2D MAP https://i.imgur.com/pdGDN2T.jpeg
+Livonia 2D MAP https://drive.usercontent.google.com/download?id=1OHniUrD_A5S1mV-NGysS2OnTiHq6eTTM&export=download&authuser=0&confirm=t&uuid=1343e227-b65f-4a13-a2e0-c265064f7ec9&at=AHZVoIN2Gd1qrpLL9GTsnL5Ka2A9%3A1798024705100 
 ## The map- Chernarus (15.36 x 15.36 km) and Livonia (12.8 x 12.8 km), with relief, roads,
 tracks, railways, airfields, ports, forests, fields and power lines.- More than 17,000 buildings, wrecks and structures at their official positions,
 with sizes measured on maps. The ten castles and the prison have their own models.- 3D and 2D views, each with satellite-style, relief and topographic looks, plus
@@ -55,6 +58,8 @@ come from the public server files. A modded server can be different.- **Measured
 castle walls, building sizes and about 70 buildings that hold no loot.- **Estimated:** roof shapes, the finish of castles, rocks and pylons, the spacing
 of some pylons in Chernarus and the radius of dynamic gas zones.- **Labels:** "possible" marks places where something can spawn, not where it is
 right now. "Made up" marks decoration.
+This app is still in its first version and may contain bugs. If anything happens, just close and reopen the app. Please leave your suggestions for improvements and bug reports in the comments—thank you very much! 
+This project is ad-free, 100% free, and has no subscriptions.
 ## Credits and licenses- Made by **el Drake**. The app's own code, textures and models are original. Please
 ask before reusing them.- Game data adapted from
 [DayZ-Central-Economy](https://github.com/BohemiaInteractive/DayZ-Central-Economy),
