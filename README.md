@@ -1,6 +1,6 @@
 # Baliza 3D: your squad's live map of Chernarus and Livonia
 
-**A 3D and 2D fan map for DayZ on Windows. Drop a marker and your whole squad sees it in real time.** *Baliza* is Spanish for "beacon". Plan your route, mark your stash and share it with your friends. There are no ads, no subscription and no central account: your group's data lives in a project that you own, or on your own PC. This is an unofficial, non-commercial fan project, not affiliated with or endorsed by Bohemia Interactive.
+**A 3D and 2D fan map for DayZ on Windows. Drop a marker and your whole squad sees it in real time.** *Baliza* is Spanish for "beacon". Plan your route, mark your stash and share it with your friends. There are no ads, no subscription and no central account: your group's data lives in a project that you own, or on your own PC. Map still on development. This is an unofficial, non-commercial fan project, not affiliated with or endorsed by Bohemia Interactive.
 
 ## Download
 
