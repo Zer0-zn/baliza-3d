@@ -30,10 +30,6 @@ infected, toxic gas and loot tiers.
 ## Extras- English, Spanish, Russian and German, with optional Cyrillic place names.- Load your own full-map image. The app fits it over the terrain and keeps it only
 on your PC.- Road corrections, walls and fences that you draw are shared with your group.- A big red break button with a countdown and an alarm, for when someone goes AFK.
 It's an inside joke that turned out to be useful.
-## GPS coordinates
-A receiver that reads `023` and `026` is shown as **X 0.23, Y 0.26**. X runs west to
-east and Y runs south to north. Type `0.23 0.26`, `023 026` or `2300 2600` (meters)
-in the search box to jump to that 100 m square.
 ## Set up an online group
 One person does this once. It uses Firebase, Google's database service, which has a
 free plan. The project belongs to you, not to the author of this app.
