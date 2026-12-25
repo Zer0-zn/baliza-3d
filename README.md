@@ -96,3 +96,5 @@ This project is ad-free, 100% free, and has no subscriptions.
 - Livonia was measured on a map photo by Greenfist. Chernarus was measured on two maps whose author has not been identified. None of them is included. If you made them, please open an issue so that you can be credited.
 - Built with [Three.js](https://threejs.org/) and [Electron](https://www.electronjs.org/), both MIT.
 - DAYZ is a registered trademark of Bohemia Interactive a.s.
+
+Map preview : <img width="1581" height="889" alt="Livonia map preview" src="https://github.com/user-attachments/assets/47dc380c-7d30-4b56-bfdc-ffe89e4e7e2e" />
