@@ -73,7 +73,7 @@ dialog{border:0;border-radius:12px;background:var(--p);color:var(--t);width:min(
   let v=0;const R=await Promise.all(P.map(async p=>{const r=await fetch(p);if(!r.ok)throw Error('red');const g=r.body.getReader(),t=[];for(;;){const{done,value}=await g.read();if(done)break;t.push(value);v+=value.length;L.textContent='Baliza 3D · '+Math.min(99,Math.round(v/4361803*100))+' %'}return new Blob(t)}));
   window.__datos=JSON.parse(await new Response(new Blob(R).stream().pipeThrough(new DecompressionStream('gzip'))).text());
   const s=document.createElement('script');s.src='app.js';s.onerror=()=>L.textContent='No se ha podido cargar. Comprueba la conexión y vuelve a abrir la app.';document.body.append(s);
-}catch(e){L.textContent=e.message==='viejo'?'Este móvil necesita iOS 16.4 o posterior.':'No se ha podido cargar. Comprueba la conexión y vuelve a abrir la app.'}})();
+}catch(e){L.textContent=e.message==='viejo'?'Este móvil necesita iOS 16.4 o posterior, o una versión actual de Chrome.':'No se ha podido cargar. Comprueba la conexión y vuelve a abrir la app.'}})();
 if('serviceWorker'in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
 </script>
 </body></html>
