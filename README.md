@@ -2,6 +2,12 @@
 
 **A 3D and 2D fan map for DayZ on Windows. Drop a marker and your whole squad sees it in real time.** *Baliza* is Spanish for "beacon". Plan your route, mark your stash and share it with your friends. There are no ads, no subscription and no central account: your group's data lives in a project that you own, or on your own PC. Map still on development. This is an unofficial, non-commercial fan project, not affiliated with or endorsed by Bohemia Interactive.
 
+## Get the app
+
+- **Windows:** [Baliza3D-Windows.zip](https://github.com/Zer0-zn/baliza-3d/releases/download/v1.0.0/Baliza3D-Windows.zip). Windows 10 or later, 64-bit.
+- **Android:** [Baliza3D-Android.apk](https://github.com/Zer0-zn/baliza-3d/releases/download/v1.0.0/Baliza3D-Android.apk). Android 8 or later. Open the file and allow the installation when Android asks.
+- **iPhone and iPad:** [open the web app](https://zer0-zn.github.io/baliza-3d/) in Safari, then tap **Share > Add to Home Screen**. iOS 16.4 or later.
+
 ## Download
 
 1. Open **Releases** and download `Baliza3D-Windows.zip`.
